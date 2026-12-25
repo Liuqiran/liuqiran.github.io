@@ -58,7 +58,6 @@ tags:
 <iframe src="https://www.google.com/maps/d/embed?mid=119HoTPMwJRmgVKISsDxl9sp08cILSDM&ehbc=2E312F" width="640" height="480"></iframe>  
 
 
-🪙BTC address: 1Lae6qzRkp62V6Tbfusv3fhtfKrXDZnoV9
 
 **Contact me**: [Telegram: Contact @liuqiran][2]
 
