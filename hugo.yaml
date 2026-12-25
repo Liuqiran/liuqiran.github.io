@@ -194,7 +194,8 @@ outputFormats:
     path: /
 
 # 这里的参数会被代码以 .Site.Params 的形式读取
-params:  
+params:
+  defaultShareImage: "android-chrome-512x512.png" # Fallback for posts without a cover or page image
   assets:
     favicon: "favicon.ico"
   css: ["css/custom.css"]
