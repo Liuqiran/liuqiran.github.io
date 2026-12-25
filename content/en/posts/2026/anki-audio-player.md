@@ -64,28 +64,27 @@ Anki's active recall and spaced repetition remain essential parts of my learning
 
 ## How to download and install on Android
 
-The app is currently distributed through GitHub Actions. The most recent downloadable test APK is **v0.1.5**, built on 4 December 2026. Newer source code (v0.1.8) has compiled successfully, but its permanent signing setup is not yet complete, so that unsigned build is not installable.
+Anki Audio Player is distributed directly through GitHub as an Android test application. No app store or computer is required.
 
-**[Download the v0.1.5 test build on GitHub](https://github.com/Liuqiran/Ankiplayer/actions/runs/47301756788)**
+**[Download APK — GitHub Releases](https://github.com/Liuqiran/Ankiplayer/releases)**
 
-On your Android phone:
+1. Open the Releases page on your Android phone and select the newest available test release.
+2. Expand **Assets** and download `AnkiAudioPlayer.apk` (not the source-code ZIP or TAR archive).
+3. Open the APK to install it. Android may ask you to allow installation from your browser or file manager; only allow it if you trust the file.
+4. Open compatible AnkiDroid first, then Anki Audio Player. Authorize access, choose decks and grant media-folder access if required.
 
-1. Open the build link above in your browser and sign in to a free GitHub account if prompted.
-2. Scroll down to **Artifacts**, then tap **AnkiAudioPlayer-debug** to download the ZIP archive.
-3. Open the ZIP in your phone's file manager and extract `app-debug.apk`.
-4. Tap the extracted APK to install. Android may ask you to allow installation from this browser or file manager; only grant that permission if you trust the file, and revoke it afterward if you wish.
-5. Open AnkiDroid first, then Anki Audio Player. Authorize AnkiDroid access, choose your decks, and grant access to the media folder if you want to play recorded audio.
+### Alternative: GitHub Actions
 
-For other builds, visit the [GitHub Actions page](https://github.com/Liuqiran/Ankiplayer/actions), choose a completed successful build, and check that its artifact contains an installable, signed APK. Do not install artifacts named `unsigned-release-not-installable`. GitHub Actions artifacts expire; the linked test build is not a permanent download.
+If no new release is available, open [GitHub Actions](https://github.com/Liuqiran/Ankiplayer/actions). Select a successful build, sign in if prompted, scroll to **Artifacts**, download **AnkiAudioPlayer-debug**, extract its ZIP archive and install `app-debug.apk`. Do not install unsigned artifacts. Older artifacts expire.
 
-**Important:** This is an older debug-signed test version, not the latest source version. Its signature may differ from previously installed versions. If Android refuses an update, do not uninstall the existing player merely to try it unless you are prepared to lose its saved settings. Do not uninstall AnkiDroid itself.
+The v0.1.8 test build is configured to use automatic Android debug signing. Download it only after its build and publication have succeeded. The [v0.1.5 test build](https://github.com/Liuqiran/Ankiplayer/actions/runs/47301756788) remains an alternative while its artifact is available.
 
-[GitHub Releases](https://github.com/Liuqiran/Ankiplayer/releases) will be the preferred download channel once a permanently signed release is available. At that point, [Obtainium](https://github.com/ImranR98/Obtainium/releases) can also track updates from `https://github.com/Liuqiran/Ankiplayer`. There is no published Release APK at present.
+**Update warning:** These are debug-signed test APKs rather than permanently signed releases. Signing identities may differ between versions, so in-place updates are not guaranteed. Uninstalling the player deletes its saved settings; record them before reinstalling if necessary. Do not uninstall AnkiDroid itself. App-store distribution is postponed.
 
 The project is in early development. Android storage restrictions, TTS engine differences and complex card templates may affect playback. This is an independent project, not an official Anki or AnkiDroid product.
 
 [Source code](https://github.com/Liuqiran/Ankiplayer) · [Report a problem](https://github.com/Liuqiran/Ankiplayer/issues)
 
-If you use Anki to learn languages, I welcome your feedback, especially about different decks, languages and TTS engines.
+Feedback from language learners is welcome, especially about different decks, languages and TTS engines.
 
 My hope is simple: **make it easier to listen to what you already learn, wherever life takes you.**

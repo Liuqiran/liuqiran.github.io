@@ -66,28 +66,27 @@ Anki 是一个非常适合利用间隔重复来记忆单词和句子的工具。
 
 ## 如何在 Android 手机上下载和安装？
 
-目前软件通过 GitHub Actions 提供测试安装包。截至 2026 年 12 月 25 日，最近可下载安装的测试版本为 **v0.1.5**（12 月 4 日构建）。新版 v0.1.8 源码已成功编译，但永久签名尚未配置，未签名安装包不能直接安装。
+Anki Audio Player 目前作为 Android 测试应用直接通过 GitHub 分发，不需要应用商店，也不需要电脑。
 
-**[前往 GitHub 下载 v0.1.5 测试版](https://github.com/Liuqiran/Ankiplayer/actions/runs/47301756788)**
+**[下载 APK — GitHub Releases](https://github.com/Liuqiran/Ankiplayer/releases)**
 
-手机操作步骤：
+1. 用手机浏览器打开 Releases 页面，选择最新可用的测试版。
+2. 展开 **Assets（下载文件）**，点击 `AnkiAudioPlayer.apk` 下载（不要下载源码 ZIP 或 TAR 压缩包）。
+3. 打开 APK 安装。如果 Android 提示允许浏览器或文件管理器安装未知来源应用，请确认信任文件后再授权。
+4. 先打开兼容的 AnkiDroid，再打开 Anki Audio Player，授权读取牌组，选择牌组，并按需授权媒体文件夹。
 
-1. 使用手机浏览器打开上面的构建页面。如有提示，登录免费的 GitHub 账号。
-2. 向下滑动，找到 **Artifacts（构建产物）**，点击 **AnkiAudioPlayer-debug**，下载 ZIP 压缩包。
-3. 用手机自带的文件管理器解压 ZIP，找到其中的 `app-debug.apk`。
-4. 点击 APK 安装。Android 可能要求允许浏览器或文件管理器安装未知来源的应用；确认信任文件后再授权，安装完毕可以关闭该权限。
-5. 先打开 AnkiDroid，再打开 Anki Audio Player。授权读取 AnkiDroid，选择牌组；如果需要播放原始录音，再授权可访问的媒体文件夹。
+### 备用方法：GitHub Actions
 
-也可以打开 [GitHub Actions 页面](https://github.com/Liuqiran/Ankiplayer/actions)，选择成功完成的构建，确认其构建产物是可安装的已签名 APK。不要安装名为 `unsigned-release-not-installable` 的未签名产物。GitHub Actions 的构建产物会过期，上述测试版链接不是永久下载地址。
+如果暂时没有新版 Release，可以打开 [GitHub Actions 构建页面](https://github.com/Liuqiran/Ankiplayer/actions)，选择成功的构建，按提示登录 GitHub，向下滑动找到 **Artifacts**，下载 **AnkiAudioPlayer-debug**，解压 ZIP 文件并安装其中的 `app-debug.apk`。不要安装未签名的构建产物。旧构建产物会过期。
 
-**注意：** 这是旧的调试签名测试版，并非最新源码版本。其签名可能与之前安装的版本不同。如果 Android 提示无法覆盖安装，请勿为了尝试而随意卸载已有播放器，卸载会清除播放器设置。无需卸载 AnkiDroid 本身。
+v0.1.8 测试版已配置自动 Android 调试签名，请在构建和发布成功后下载。若尚未成功发布，仍可在构建产物有效期内下载 [v0.1.5 测试版](https://github.com/Liuqiran/Ankiplayer/actions/runs/47301756788)。
 
-永久签名配置完成并正式发布后，将优先通过 [GitHub Releases](https://github.com/Liuqiran/Ankiplayer/releases) 提供 APK，届时也可以使用 [Obtainium](https://github.com/ImranR98/Obtainium/releases) 添加仓库地址 `https://github.com/Liuqiran/Ankiplayer` 检查更新。目前 Releases 尚无正式 APK。
+**更新注意事项：** 目前 APK 采用调试签名而非永久发布签名，不同版本的签名可能不一致，不能保证覆盖更新。卸载播放器会清除其保存的设置，必要时重装前请先记录设置。无需卸载 AnkiDroid 本身。应用商店分发暂时搁置。
 
-软件仍处于早期开发阶段，Android 存储限制、TTS 引擎差异和复杂卡片模板都可能影响播放。本项目独立开发，并非 Anki 或 AnkiDroid 官方产品。
+软件仍处于早期开发阶段，Android 存储限制、TTS 引擎差异及复杂卡片模板都可能影响播放。本项目独立开发，并非 Anki 或 AnkiDroid 官方产品。
 
 [项目源码](https://github.com/Liuqiran/Ankiplayer) · [反馈问题](https://github.com/Liuqiran/Ankiplayer/issues)
 
-如果你也使用 Anki 学习外语，欢迎试用并反馈不同牌组、语言和 TTS 引擎的使用体验。
+欢迎语言学习者反馈不同牌组、语言和 TTS 引擎的使用体验。
 
 我的想法很简单：**让自己无论身处何地，都能更方便地听到已经学过的内容。**
