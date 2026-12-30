@@ -57,4 +57,5 @@ Each valid date is counted separately in the reading chart.
 | よむよむ文庫 Lv1 |  | 2026-07| 5 |
 | Tadoku Graded Reader LVL 1 (25) |  | 2026-09-28 | 5 |
 | The Mom Test | Rob Fitzpatrick | 2026-10-07 | 5 |
+| The Seven Principles for Making Marriage Work | John M. Gottman; Nan Silver | 2026-12-31 | 5 |
 | Beyond Happiness | Jenn Lim | Reading |  |
